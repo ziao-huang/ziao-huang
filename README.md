@@ -1,5 +1,4 @@
-[README.md](https://github.com/user-attachments/files/36041093/README.md)
-<h2 align="center">Hi there! 👋</h2>
+<h2 align="center">Hola! 👋</h2>
 
 <p align="center">
   MSc Student @ <a href="https://english.nudt.edu.cn/">National University of Defence Technology</a><br>
