@@ -1,7 +1,7 @@
-<h2 align="center">Hola! 👋</h2>
+<h2 align="center"> Hola! 👋</h2>
 
 <p align="center">
-  MSc Student @ <a href="https://english.nudt.edu.cn/">National University of Defence Technology</a><br>
+  黄子傲 (Ziao Huang) | MSc Student @ <a href="https://english.nudt.edu.cn/">National University of Defence Technology</a><br>
   Multi-view Classification<br>
   <a href="https://github.com/ziao-huang">GitHub @ziao-huang</a> · <a href="https://github.com/ziao-huang/college-beamer">College Beamer templates</a> · <a href="mailto:ziaohuang03@gmail.com">ziaohuang03[at]gmail.com</a>
 </p>
@@ -16,7 +16,8 @@ I am currently working on efficient multi-view learning algorithms that jointly 
 
 I aspire to become a researcher with a deep understanding of multimodal learning, AI for Science (AI4S), and data mining. My long-term goal is to bridge cutting-edge AI research and real-world scientific applications, advancing both technological innovation and scientific discovery.
 
-## 🛠️ L & T
+## 🛠️ Languages & Tools
+[![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ziao-huang&layout=compact&theme=tokyonight&langs_count=6)](https://github.com/ziao-huang?tab=repositories)
 
 <p>
   <a href="https://code.visualstudio.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" height="34" alt="VS Code" title="VS Code" /></a>
@@ -36,12 +37,9 @@ I aspire to become a researcher with a deep understanding of multimodal learning
 [瑞典 / Sweden] 帕特里克·斯文松 / Patrik Svensson  
 <sub>Original Swedish title: Ålevangeliet · Chinese translation: 徐昕</sub>
 
-> 这是一个大悖论，也是我们这个时代的鳗鱼问题的一部分：为了认识鳗鱼，我们必须对它们感兴趣；为了让我们保持兴趣，就必须继续捕杀和食用它们。至少有一部分与鳗鱼关系更近的人是这么认为的。一条鳗鱼不能只是作为一条鳗鱼而存在。一条鳗鱼不能仅仅作为其本身而存在。就这样，它也成了我们跟这个星球上所有其他形式的生命之间复杂关系的一个象征。
-
-<details>
-<summary>English translation of the Chinese excerpt</summary>
-
 > Here lies a profound paradox, one that forms part of the eel question of our time: to understand eels, we must be interested in them; yet to sustain that interest, we must keep catching, killing, and eating them. At least, that is what some of those closest to eels believe. An eel is not permitted to exist merely as an eel, nor simply to exist for its own sake. In this way, the eel has come to symbolize our complicated relationship with every other form of life on this planet.
+
+> 这是一个大悖论，也是我们这个时代的鳗鱼问题的一部分：为了认识鳗鱼，我们必须对它们感兴趣；为了让我们保持兴趣，就必须继续捕杀和食用它们。至少有一部分与鳗鱼关系更近的人是这么认为的。一条鳗鱼不能只是作为一条鳗鱼而存在。一条鳗鱼不能仅仅作为其本身而存在。就这样，它也成了我们跟这个星球上所有其他形式的生命之间复杂关系的一个象征。
 
 </details>
 
