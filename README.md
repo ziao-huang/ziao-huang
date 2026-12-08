@@ -17,7 +17,6 @@ I am currently working on efficient multi-view learning algorithms that jointly 
 I aspire to become a researcher with a deep understanding of multimodal learning, AI for Science (AI4S), and data mining. My long-term goal is to bridge cutting-edge AI research and real-world scientific applications, advancing both technological innovation and scientific discovery.
 
 ## 🛠️ Languages & Tools
-[![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ziao-huang&layout=compact&theme=tokyonight&langs_count=6)](https://github.com/ziao-huang?tab=repositories)
 
 <p>
   <a href="https://code.visualstudio.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" height="34" alt="VS Code" title="VS Code" /></a>
